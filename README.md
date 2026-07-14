@@ -1,5 +1,7 @@
 # DiffusionRank: Learning to Rank via Denoising Diffusion
 
+Quick links: 📃 [Paper](https://dl.acm.org/doi/10.1145/3805713.3820437)
+
 Official implementation of **DiffusionRank**, accepted at **ICTIR 2026** (*From Noise to Order: Learning to Rank via Denoising Diffusion*).
 
 
